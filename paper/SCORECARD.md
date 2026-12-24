@@ -6,8 +6,8 @@ Rule (locked 2026-10-26): mean net alpha > 2.0% per 60 days and > 55.0% of trade
 
 | | |
 | --- | --- |
-| Data as of | 2026-12-23 |
-| Breadth now | 45.8% (buys only at >= 80.0%) |
+| Data as of | 2026-12-24 |
+| Breadth now | 42.6% (buys only at >= 80.0%) |
 | Last weekly check | 2026-12-07, breadth 49.4% |
 | Last weekly picks | none, in cash |
 | Weeks run / weeks traded | 5 / 0 |
